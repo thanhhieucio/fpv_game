@@ -85,6 +85,16 @@ Có gì chưa ổn, chưa giống, hay muốn thêm gì, anh em cứ [viết gó
 - Thời tiết và máy bay thật trong game chỉ để tham khảo, có thể trễ hoặc thiếu. Đừng dựa vào đó để quyết định bay thật.
 - Trước khi bay thật, tra vùng cấm và hạn chế bay ở [cambay.mod.gov.vn](https://cambay.mod.gov.vn).
 
+## Ghi công
+
+Cảm ơn anh em nhóm đã giúp đỡ và cùng góp công xây dựng game này.
+
+**MY TEAMS:** Đá Tảng · Bố Trẻ Con · Quoc Vuong · Vuong Nguyen · Thạch Nguyễn · Bình Minh · Tùng Lâm · Nguyễn Văn Sơn
+
+**Cùng góp công:** Nguyễn Trung Kiên · Trần Xuân Chiến
+
+Cảm ơn cả những anh em đã bay thử và góp ý mà chưa kịp ghi tên ở đây.
+
 ## Nguồn dữ liệu
 
 Thời tiết: [Weather data by RainViewer](https://www.rainviewer.com/), [Open-Meteo](https://open-meteo.com/), [aviationweather.gov](https://aviationweather.gov/). Máy bay thật: [adsb.fi](https://adsb.fi), [adsb.lol](https://www.adsb.lol). Độ cao: Copernicus DEM. Mặt bằng một số bản đồ: © [OpenStreetMap](https://www.openstreetmap.org/copyright). Danh sách đầy đủ: bấm nút **Ghi công** ở cửa sổ khởi động của game.
