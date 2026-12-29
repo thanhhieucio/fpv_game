@@ -1,5 +1,15 @@
 # Sân Tập Bay
 
+Cảm ơn anh em nhóm đã giúp đỡ và cùng góp công xây dựng game này.
+
+**MY TEAMS:** Đá Tảng · Bố Trẻ Con · Quoc Vuong · Vuong Nguyen · Thạch Nguyễn · Bình Minh · Tùng Lâm · Nguyễn Văn Sơn
+
+**Cùng góp công:** Nguyễn Trung Kiên · Trần Xuân Chiến
+
+Cảm ơn cả những anh em đã bay thử và góp ý mà chưa kịp ghi tên ở đây.
+
+---
+
 Game tập bay **FPV** và **cánh bằng** cho anh em Việt Nam, bay ngay trên những địa danh quen thuộc của mình. **Miễn phí hoàn toàn.**
 
 ### [Tải game cho Windows (SanTapBay.exe)](https://github.com/thanhhieucio/fpv_game/releases/latest/download/SanTapBay.exe)
@@ -84,16 +94,6 @@ Có gì chưa ổn, chưa giống, hay muốn thêm gì, anh em cứ [viết gó
 - Đây **chỉ là mô phỏng**. Bay giỏi trong game chưa phải là bay giỏi ngoài đời, nhưng sẽ đỡ rơi hơn nhiều.
 - Thời tiết và máy bay thật trong game chỉ để tham khảo, có thể trễ hoặc thiếu. Đừng dựa vào đó để quyết định bay thật.
 - Trước khi bay thật, tra vùng cấm và hạn chế bay ở [cambay.mod.gov.vn](https://cambay.mod.gov.vn).
-
-## Ghi công
-
-Cảm ơn anh em nhóm đã giúp đỡ và cùng góp công xây dựng game này.
-
-**MY TEAMS:** Đá Tảng · Bố Trẻ Con · Quoc Vuong · Vuong Nguyen · Thạch Nguyễn · Bình Minh · Tùng Lâm · Nguyễn Văn Sơn
-
-**Cùng góp công:** Nguyễn Trung Kiên · Trần Xuân Chiến
-
-Cảm ơn cả những anh em đã bay thử và góp ý mà chưa kịp ghi tên ở đây.
 
 ## Nguồn dữ liệu
 
