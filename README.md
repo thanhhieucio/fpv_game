@@ -26,6 +26,8 @@ Hồi mới tập, tôi thấy các game SIM trước đây khá phức tạp v�
 
 Theo chúng tôi biết, đây có lẽ là game đầu tiên của Việt Nam giúp cộng đồng tập bay cả FPV lẫn cánh bằng. Nó không phải là tốt nhất, nhưng mỗi lần mở lên, thấy Hồ Gươm, cầu Long Biên hay Mã Pí Lèng, tôi thấy thân thuộc.
 
+![Cầu Long Biên, Hà Nội](anh/long-bien.jpg)
+
 | | |
 |---|---|
 | ![Cột cờ Lũng Cú, Hà Giang](anh/ha-giang.jpg) | ![Tam Cốc, Ninh Bình](anh/ninh-binh.jpg) |
