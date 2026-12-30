@@ -39,7 +39,7 @@ Theo chúng tôi biết, đây có lẽ là game đầu tiên của Việt Nam g
 
 1. Tải [SanTapBay.exe](https://github.com/thanhhieucio/fpv_game/releases/latest/download/SanTapBay.exe) rồi bấm đúp. Game mở trong Chrome hoặc Edge, không cần cài gì thêm.
 2. Cắm TX vào máy tính bằng cáp USB, chọn chế độ **USB Joystick (HID)** trên TX.
-3. Trong game, mở mục **TX**, bấm **Bắt đầu dò cần** rồi gạt theo hướng dẫn. Các cần chạy đúng là bay được.
+3. Trong game, mở mục **TX**, bấm **Calibrate TX** rồi gạt theo hình, giữ yên là tự sang bước sau. Các cần chạy đúng là bay được.
 
 TX dùng ELRS còn nối được qua WiFi hoặc Bluetooth nếu module phát hỗ trợ. Chưa có TX thì bay thử bằng bàn phím hoặc chuột.
 
