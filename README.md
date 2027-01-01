@@ -14,6 +14,8 @@ Game tập bay **FPV** và **cánh bằng** cho anh em Việt Nam, bay ngay trê
 
 ### [Tải game cho Windows (SanTapBay.exe)](https://github.com/thanhhieucio/fpv_game/releases/latest/download/SanTapBay.exe)
 
+### [Tải game cho Linux (SanTapBay-linux-x64.tar.gz)](https://github.com/thanhhieucio/fpv_game/releases/latest/download/SanTapBay-linux-x64.tar.gz)
+
 ![Cầu Rồng, Đà Nẵng](anh/da-nang.jpg)
 
 ## Vì sao có game này
@@ -44,6 +46,19 @@ Theo chúng tôi biết, đây có lẽ là game đầu tiên của Việt Nam g
 TX dùng ELRS còn nối được qua WiFi hoặc Bluetooth nếu module phát hỗ trợ. Chưa có TX thì bay thử bằng bàn phím hoặc chuột.
 
 Exe chưa có chữ ký số nên Windows có thể cảnh báo lúc mở lần đầu: bấm **More info**, rồi **Run anyway**. Game chạy trên Windows 10 và 11 64-bit, những lần sau tự cập nhật khi mở.
+
+### Trên Linux
+
+Cần Linux 64-bit (x86_64) và Chrome hoặc Chromium. Tải [SanTapBay-linux-x64.tar.gz](https://github.com/thanhhieucio/fpv_game/releases/latest/download/SanTapBay-linux-x64.tar.gz), mở terminal ở thư mục vừa tải rồi chạy:
+
+```bash
+tar xzf SanTapBay-linux-x64.tar.gz
+./SanTapBay/san-tap-bay.sh
+```
+
+Giữ terminal mở trong lúc chơi, bấm `Ctrl+C` để tắt game. Những lần sau game cũng tự cập nhật khi mở.
+
+Đây là bản Linux đầu tiên, mới chạy thử trên Ubuntu và chưa thử với TX thật. TX cắm USB được đọc qua trình duyệt, chưa đọc thẳng cổng USB như bản Windows. Anh em dùng Linux bay thử rồi góp ý giúp nhé.
 
 ## Trong game có gì
 
@@ -99,6 +114,6 @@ Có gì chưa ổn, chưa giống, hay muốn thêm gì, anh em cứ [viết gó
 
 ## Nguồn dữ liệu
 
-Thời tiết: [Weather data by RainViewer](https://www.rainviewer.com/), [Open-Meteo](https://open-meteo.com/), [aviationweather.gov](https://aviationweather.gov/). Máy bay thật: [adsb.fi](https://adsb.fi), [adsb.lol](https://www.adsb.lol). Độ cao: Copernicus DEM. Mặt bằng một số bản đồ: © [OpenStreetMap](https://www.openstreetmap.org/copyright). Danh sách đầy đủ: bấm nút **Ghi công** ở cửa sổ khởi động của game.
+Thời tiết: [Weather data by RainViewer](https://www.rainviewer.com/), [Open-Meteo](https://open-meteo.com/), [aviationweather.gov](https://aviationweather.gov/). Máy bay thật: [adsb.fi](https://adsb.fi), [adsb.lol](https://www.adsb.lol). Độ cao: Copernicus DEM. Mặt bằng một số bản đồ: © [OpenStreetMap](https://www.openstreetmap.org/copyright). Danh sách đầy đủ: bấm nút **Ghi công** ở cửa sổ khởi động của game, trên Linux là tệp `GHI-CONG.txt`.
 
 Chúc anh em bay vui, ít rơi. Hẹn gặp ngoài sân!
